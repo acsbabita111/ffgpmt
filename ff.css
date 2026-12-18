@@ -407,3 +407,6 @@ h1,h2,h3,h4,p,li,span,a,div{overflow-wrap:anywhere}
 .ff-suggest a,.ff-suggest button{font:inherit;font-weight:700;border-radius:999px;padding:6px 16px;border:0;cursor:pointer;min-height:36px}
 .ff-suggest a{background:#f9a825;color:#14233a;text-decoration:none}
 .ff-suggest button{background:#fff;color:#14233a}
+/* v3.2 PageSpeed fixes */
+.section .map-note,.section.soft .map-note{color:#4e5d67}
+.contact-card a{display:inline-block;padding:3px 0;min-height:24px}
